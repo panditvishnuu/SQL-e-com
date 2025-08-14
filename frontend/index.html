@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SQL CRUD Simulator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>SQL CRUD Operations Simulator</h1>
+
+      <!-- Form -->
+      <form id="crudForm">
+        <input type="hidden" id="editIndex" />
+        <input type="text" id="name" placeholder="Enter Name" />
+        <input type="email" id="email" placeholder="Enter Email" />
+        <input type="text" id="role" placeholder="Enter Role" />
+        <button type="submit" id="saveBtn">Add Record</button>
+      </form>
+
+      <!-- Search -->
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="Search by Name or Role"
+        style="width: 100%; margin-bottom: 10px"
+      />
+
+      <!-- Table -->
+      <table id="dataTable">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Role</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
